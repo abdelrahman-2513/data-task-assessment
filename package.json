@@ -1,0 +1,27 @@
+{
+  "name": "data-task",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "import": "ts-node src/scripts/import.ts",
+    "transform": "ts-node src/scripts/transform.ts",
+    "seed": "ts-node src/scripts/seed.ts",
+    "export": "ts-node src/scripts/export.ts",
+    "run:all": "npm run import && npm run transform && npm run seed && npm run export"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "dotenv": "^17.4.2",
+    "mongoose": "^9.6.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
